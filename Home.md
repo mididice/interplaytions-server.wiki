@@ -2,8 +2,9 @@ import os
 from os import listdir
 from os.path import isfile, join
 import pretty_midi
+from django.conf import settings
 
-
+test_p = settings.MEDIA_ROOT 
 media_path = '/home/samdasu/midi/midi'
 mypath = '1451390768'
 path = os.path.join(media_path, mypath)
